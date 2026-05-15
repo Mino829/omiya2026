@@ -38,7 +38,7 @@ def main() -> None:
         min_tracking_confidence=0.7
     ) as face_mesh:
         
-        cap = cv2.VideoCapture(0)
+        cap = cv2.VideoCapture(0) #Webカメラを付けて動かすときは1に変更する
         if not cap.isOpened():
             print("エラー: カメラにアクセスできません。")
             sys.exit(1)
