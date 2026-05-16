@@ -19,7 +19,7 @@ class EMAFilter:
         return self.smoothed
 
 def main() -> None:
-    OSC_IP: str = "172.31.72.3" #送信先のiPアドレス
+    OSC_IP: str = "120.0.0.1" #送信先のiPアドレス
     OSC_PORT: int = 50000 #送信先と共通のポート
 
     client = udp_client.SimpleUDPClient(OSC_IP, OSC_PORT)
